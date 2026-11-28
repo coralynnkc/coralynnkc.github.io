@@ -174,6 +174,16 @@ p.notop {
   line-height: 14px;
 }
 
+/* Reflections — embedded PDF */
+.reflection object.pdf {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
 /* Snippets — masonry */
 .masonry {
   column-count: 2;

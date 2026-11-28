@@ -15,6 +15,73 @@
         <a href="snippets.html">Snippets</a>
       </nav>
       <main>
+        <article class="reflection" id="nobody-in-the-room">
+          <h2>Nobody in the Room</h2>
+          <p class="source">
+            November 2026 · Where the gap between human and machine prose
+            moved between 2024 and 2026.
+          </p>
+          <p>
+            In 2024,
+            <a
+              href="https://doi.org/10.1073/pnas.2422455122"
+              target="_blank"
+              rel="noopener"
+              >Reinhart et al.</a
+            >
+            showed that language models asked to continue a passage of human
+            prose drift away from human style, and that instruction tuning
+            rather than scale is what pushes them there. I wanted to know
+            whether that still holds two model generations later, so I
+            extended their corpus with four 2026 models (Claude Opus 5, Claude
+            Opus 5.5, GPT-5.6 Sol, and Kimi K2) and ran all 958 continuations
+            through five families of tools in the
+            <a
+              href="https://github.com/NLP-Suite/NLP-Suite"
+              target="_blank"
+              rel="noopener"
+              >NLP Suite</a
+            >, from word counts and topic models to dependency parsers and
+            neural sentiment.
+          </p>
+          <p>
+            The 2024 instruction-tuned models write in a recognizable house
+            style: characters 'gaze', feelings are named and hopeful, and few
+            real people, places, or numbers show up. The Claude models have
+            dropped nearly all of it, and GPT-5.6 Sol and Kimi K2 part of it.
+            What replaced it is quieter. All four 2026 models make 'nobody'
+            the subject of their sentences (25 times per Claude model, against
+            once in the human texts), set their scenes at doors and windows
+            instead of named places, and read more negative than the human
+            authors to every neural sentiment model.
+          </p>
+          <p>
+            I think the main implication is for detection: a benchmark or
+            excess-word list calibrated on 2024 models is measuring a style
+            that newer models no longer write. I also found refusals that
+            track copyright status (GPT-5.6 Sol declined 13 of 15
+            screenplays), and the bugs I hit in the NLP Suite turned into 42
+            merged pull requests upstream.
+          </p>
+          <object
+            class="pdf"
+            data="assets/papers/nobody-in-the-room.pdf"
+            type="application/pdf"
+          >
+            <p>
+              Your browser can't display the PDF here.
+              <a href="assets/papers/nobody-in-the-room.pdf">Open the paper</a>.
+            </p>
+          </object>
+          <p class="source">
+            <a
+              href="assets/papers/nobody-in-the-room.pdf"
+              target="_blank"
+              rel="noopener"
+              >Open the paper in a new tab</a
+            >
+          </p>
+        </article>
         <article class="reflection" id="ai-labor">
           <h2>AI &amp; Labor</h2>
           <p class="source">
@@ -47,17 +114,14 @@
           </p>
           <p>
             The promise was less work. What you actually get is more work in
-            less time. The real work was never the typing. It was the deciding:
-            does this handle the empty case, does it match how the rest of the
+            less time. The hard part was always deciding: does this handle the empty case, does it match how the rest of the
             monolith does it, is this the abstraction you want or just the one
             that compiles. A model can produce a plausible change in seconds;
             what it cannot do is hold the whole system in its head and notice
             that the 'fix' introduces a race condition under the exact load
             pattern you see during a fundraising surge. That noticing is
             judgment, and judgment is the scarce thing. The keystrokes are gone,
-            but the responsibility stayed exactly where it was, and
-            responsibility is the one part that does not delegate: you can hand
-            off the typing but not the answer for it.
+            but the responsibility for what ships is still yours.
           </p>
           <p>
             The cleanest way to describe the change is that the job moved from
@@ -67,11 +131,10 @@
             of why it works. When you read a draft you didn't write, you have to
             reconstruct that model backwards, under time pressure, with every
             incentive to assume it's fine. There's no satisfying click of having
-            built something, only the quieter accumulation of having approved,
-            rejected, re-prompted, and cleaned up.
+            built something, only a pile of approvals, rejections, re-prompts, and cleanup.
           </p>
           <p>
-            None of it is a new story. Washing machines didn't end up doing your
+            This has happened with plenty of tools before. Washing machines didn't end up doing your
             laundry for you. ATMs were supposed to wipe out bank tellers, and
             banks ended up employing more of them, just doing different work.
             Calculators didn't make you stop doing math, and the internet didn't
@@ -79,7 +142,7 @@
             where the hard part lives; the hard part doesn't go away. AI does
             the same thing, faster. When a draft becomes nearly free you don't
             make one draft, you make ten, and now someone has to read all ten
-            and find the one that quietly made something up. People are starting
+            and find the one that made something up. People are starting
             to name the particular tiredness in that, and they're right to,
             because generating is fast and a little thrilling while verifying is
             slow and gives you none of the flow state and all of the
@@ -89,13 +152,11 @@
           <p>
             The work that survives all of this is the work that was arguably
             always the point. Knowing what good looks like is what keeps a
-            codebase from rotting into something nobody can safely change.
+            codebase from rotting into something too risky to touch.
             Deciding what's worth building is the difference between shipping
-            value and shipping features nobody asked for. Owning the call is
+            value and shipping features users didn't ask for. Owning the call is
             what lets a team move fast without breaking the things that actually
-            matter, like the donation page during a surge. None of these get
-            easier when generation gets cheap; if anything they get harder,
-            because there is more plausible output to judge and less time to
+            matter, like the donation page during a surge. Cheap generation makes each of these harder, because there is more plausible output to judge and less time to
             judge it in. This kind of work is badly undervalued right now,
             precisely because it doesn't look like work the way typing for eight
             hours did.
@@ -104,8 +165,7 @@
             I'm new enough to this that I won't pretend to know how it resolves.
             Maybe this is the better version of the job, or maybe my optimism is
             just inexperience, and the exhaustion catches up with me once I've
-            been doing this longer. What I do know is that the part of the work
-            with nowhere left to hide is the part worth getting good at, and
+            been doing this longer. What I do know is that the judgment that's left over is the part worth getting good at, and
             that's where I'm trying to put my attention while the rest of it
             sorts itself out.
           </p>
@@ -215,8 +275,7 @@
               user touches, and it's what decides whether they trust the tool
               enough to use it at all. The analysis code could be perfect and
               still go unused behind a confusing screen, so hand-building the
-              Django forms with some care wasn't extra polish; from the user's
-              side it basically is the project. I still have a lot to learn and
+              Django forms with some care mattered: from the user's side, the forms basically are the project. I still have a lot to learn and
               <a
                 href="https://michalmalewicz.medium.com/ui-design-direction-2026-2027-2b4b6eb88336"
                 target="_blank"
@@ -301,8 +360,7 @@
             the months-long project; it's the thing that keeps you at the desk
             long enough for the slow part to pay off at all. I still believe the
             big things get built gradually, but I've stopped filing the small,
-            immediate gratification of doing one thing well under suspicion. It
-            isn't a tax on the long game, it's something to celebrate.
+            immediate gratification of doing one thing well under suspicion. I think it's something to celebrate.
           </p>
         </article>
         <article class="reflection" id="experience-machine">
@@ -429,7 +487,7 @@
         </article>
       </main>
       <aside class="toc">
-        <a href="#spec-driven-development">Specs</a>
+        <a href="#nobody-in-the-room">Nobody</a>
         <a href="#ai-labor">Labor</a>
         <a href="#nlp-suite">NLP Suite</a>
         <a href="#gratification">Gratification</a>
