@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects · Coralynn Yang</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="layout">
+      <nav>
+        <a href="index.html">About</a>
+        <a href="projects.html" class="current">Projects</a>
+        <a href="reflections.html">Reflections</a>
+        <a href="snippets.html">Snippets</a>
+      </nav>
+      <main>
+        <p>
+          Things I've built or worked on outside of my job at ActBlue. A few
+          of these live in private repos; if one looks interesting, I'm happy
+          to walk through it.
+        </p>
+
+        <article class="reflection" id="nlp-suite">
+          <h2>NLP Suite</h2>
+          <p class="source">
+            Maintainer · Python, Tkinter, pytest · June 2026 to now
+          </p>
+          <p>
+            The
+            <a
+              href="https://github.com/NLP-Suite/NLP-Suite"
+              target="_blank"
+              rel="noopener"
+              >NLP Suite</a
+            >
+            is a desktop toolkit that lets social scientists run text analysis
+            (topic models, parsers, sentiment) without writing code. I started as a contributor and now maintain it: I've merged
+            104 pull requests and shipped four releases, including a Python 3.11 security
+            upgrade and a migration to Tcl/Tk 9. I also built the release
+            tooling, a sweep of 129 tool recipes plus a startup benchmark, so a
+            change in output gets caught before a researcher finds it in their
+            results.
+          </p>
+        </article>
+
+        <article class="reflection" id="debatabase">
+          <h2>Debatabase</h2>
+          <p class="source">
+            Next.js, Supabase, FastAPI, ChromaDB, ONNX Runtime · private repo
+          </p>
+          <p>
+            The Emory debate team's tools behind one login: search over every
+            card on the caselist wikis of the teams we track, shared judge
+            ratings that turn into per-tournament pref sheets, and a board for
+            research assignments. Search is hybrid (keyword plus meaning) with
+            a reranker, and serving both models through ONNX Runtime instead
+            of PyTorch cut the API's cold start from about 20 seconds to about
+            8. A second deployment runs for a high school team I coach.
+          </p>
+        </article>
+
+        <article class="reflection" id="cardmirror">
+          <h2>CardMirror</h2>
+          <p class="source">
+            Open-source contributor · TypeScript, ProseMirror ·
+            <a href="https://cardmirror.app" target="_blank" rel="noopener"
+              >cardmirror.app</a
+            >
+          </p>
+          <p>
+            A cross-platform replacement for Verbatim, the Microsoft Word
+            add-in most US debate teams write their evidence in. I'm the
+            third-largest contributor, with 23 merged pull requests, mostly
+            navigation, send-to-speech, and co-editing features and fixes.
+          </p>
+        </article>
+
+        <article class="reflection" id="debate-ratings">
+          <h2>Debate ratings</h2>
+          <p class="source">
+            Python ·
+            <a
+              href="https://coralynnkc.github.io/elo-v2/"
+              target="_blank"
+              rel="noopener"
+              >college leaderboard</a
+            >
+            ·
+            <a
+              href="https://www.policydebatecentral.com"
+              target="_blank"
+              rel="noopener"
+              >high school rankings</a
+            >
+          </p>
+          <p>
+            Rating models built from Tabroom round results. The high school
+            one is an adjusted Elo over 6,000+ rounds and 900+ teams, which I
+            publish for Policy Debate Central after each major tournament. The
+            college one uses TrueSkill and covers five seasons, with a page for
+            every team's round-by-round rating history.
+          </p>
+        </article>
+
+        <article class="reflection" id="small-tools">
+          <h2>Smaller tools</h2>
+          <ul>
+            <li>
+              <a
+                href="https://coralynnkc.github.io/prefs-utility/"
+                target="_blank"
+                rel="noopener"
+                >prefs-utility</a
+              >: Tabroom has no bulk import for judge preferences, so this
+              lets you re-rank a pref sheet in the browser and then gives you a
+              short checklist of exactly what to re-enter.
+            </li>
+            <li>
+              <a
+                href="https://goizueta-degree-tracker.vercel.app"
+                target="_blank"
+                rel="noopener"
+                >Goizueta Degree Tracker</a
+              >: an unofficial requirement tracker and semester planner for
+              Emory's BBA, built for a business school group project.
+            </li>
+            <li>
+              personal-os (private): the dashboard I run my week from, with
+              tasks, habits, and calendar in one place.
+            </li>
+            <li>
+              <a href="reflections.html#nobody-in-the-room">Nobody in the Room</a
+              >: a research project on how machine-written prose changed
+              between 2024 and 2026 models.
+            </li>
+          </ul>
+        </article>
+      </main>
+    </div>
+  </body>
+</html>
